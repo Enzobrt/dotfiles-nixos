@@ -198,9 +198,9 @@ in {
     patch
     wiremix
     pulsemeeter
+    spotdl
 
     wifitui
-    #impala # No funciona sin iwd
 
     bluetui
     bluetuith
@@ -225,6 +225,7 @@ in {
     ninja
     nodejs
     openjdk
+    jdk21
     #plocate
     arandr
     tree-sitter

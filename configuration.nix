@@ -388,12 +388,13 @@
     enable = true;
     remotePlay.openFirewall = true; # Open ports in the firewall for Steam Remote Play
     dedicatedServer.openFirewall = true; # Open ports for Source Dedicated Server hosting
-  };
+    gamescopeSession.enable = true;
 
-  programs.steam.extraPackages = with pkgs; [
-    gamescope
-    jdk
-  ];
+    extraPackages = with pkgs; [
+      gamescope
+      jdk
+    ];
+  };
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
