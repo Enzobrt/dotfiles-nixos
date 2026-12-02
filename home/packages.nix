@@ -107,6 +107,7 @@ in {
 
     ## Internet
     brave
+    google-chrome
     syncthing
     kdePackages.kdeconnect-kde
     signal-desktop
@@ -171,18 +172,17 @@ in {
     dmenu
     wofi
     rofi
-    fuzzel
 
-    fastfetch
+    fast-ssh
 
-    lf
     yazi
     fzf
+    lf
     tree
     bat
 
-    fastfetch
     lm_sensors
+    fastfetch
     btop
 
     tldr
@@ -205,9 +205,10 @@ in {
     bluetui
     bluetuith
 
-    tty-clock
+    # tty-clock
 
     #typer
+    tt
 
     ydotool
     xclip
@@ -226,7 +227,7 @@ in {
     nodejs
     openjdk
     jdk21
-    #plocate
+    plocate
     arandr
     tree-sitter
     eww
