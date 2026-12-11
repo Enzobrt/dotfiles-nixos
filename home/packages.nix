@@ -5,12 +5,12 @@
 }: let
   # ES-DE wrapper
   es-de = pkgs.appimageTools.wrapType2 {
-    pname = "emulationstation-de";
+    pname = "es-de";
     version = "3.5.0";
 
     src = pkgs.fetchurl {
       url = "https://packages.es-de.org/release/3.5.0/ES-DE_x64.AppImage";
-      sha256 = "109mfa3aag6x4gf08326cbgs09dl403ygvaqm8yicmcdfd6s8q9w";
+      hash = "sha256-q8KZmhI4X4V3W9P5hvqJHHa2nfN5H3wS5MeDzzw2MPU=";
     };
   };
 

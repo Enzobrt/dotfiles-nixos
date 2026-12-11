@@ -1,76 +1,72 @@
 warning: Git tree '/etc/nixos' is dirty
 building the system configuration...
 warning: Git tree '/etc/nixos' is dirty
-these 25 derivations will be built:
-  /nix/store/2r9wjna141sfwfpwc8lhh54wlq8jl249-hm_.localshareapplicationsesde.desktop.drv
-  /nix/store/5w2jisknsad6qvl8bgdaxjp232v080bl-emulationstation-de-3.5.0-fhsenv-profile.drv
-  /nix/store/62vr7l10sm6xd99lcqfnm0f87sv9y0pn-emulationstation-de-3.5.0-fhsenv-rootfs.drv
-  /nix/store/nkkbs07sj66z49qbprrr18x79irgraff-ES-DE_x64.AppImage.drv
-  /nix/store/7f48907xai34mf5dgsqjf2j7yhdls8ss-emulationstation-de-3.5.0-extracted.drv
-  /nix/store/ng4v90wz3akrcyyqfnlpy4gcaim6cd18-emulationstation-de-3.5.0-init.drv
-  /nix/store/3nm3slsnd4bl45zq14gx9arcvwzlf4g0-emulationstation-de-3.5.0-bwrap.drv
+these 24 derivations will be built:
   /nix/store/ny2vggcpsq3mci8v9v3dbpnbbxyla9r0-gb-studio-linux.AppImage.drv
   /nix/store/ldbmqlmqdd343lyjkjy87hc62c7xgv91-gb-studio-4.3.3-extracted.drv
   /nix/store/aa3ww37ancfxfddz0xzd56di66qmzq2d-gb-studio-4.3.3-init.drv
   /nix/store/9r7fx94c0nk4fana8ywg0yz9gxm0hk3x-gb-studio-4.3.3-fhsenv-profile.drv
   /nix/store/d1r3c1dd8p0dq72nyqqyygdzc8n3bhja-gb-studio-4.3.3-fhsenv-rootfs.drv
   /nix/store/3rbia71xdjssdl5ggq0gk92lljlcznp8-gb-studio-4.3.3-bwrap.drv
-  /nix/store/kpprb98ngvlsd6bbchlq8mzcjlmbn9gh-emulationstation-de-3.5.0.drv
   /nix/store/pa3849ghlccfds3f46zb4kwan5rx94nf-gb-studio-4.3.3.drv
-  /nix/store/cpr6asyj3n91cn7c40iy6qhvrqy37czq-home-manager-path.drv
-  /nix/store/mvyghjcr2kng9kxhw0gnwvmpf9y7wbkc-user-environment.drv
-  /nix/store/yib1qb45i1md545xxdxh6a4raav9h06a-hm_fontconfigconf.d10hmfonts.conf.drv
-  /nix/store/apfj56g6wm3jl58s3axs5nxnrd4sihi0-home-manager-files.drv
-  /nix/store/wahrq2mypk1mzqskxkfwdg7q0qkl9dxk-home-manager-generation.drv
-  /nix/store/i6qr9h93jnn8rgr20iwvcw6yg95qfgnm-unit-home-manager-enzo.service.drv
-  /nix/store/ypqi7z52r9qvc2yzh309a8hjs0ixbnnw-system-units.drv
-  /nix/store/4vzxs1wjm3xyhbdhj9q9wgssvhaax7rv-etc.drv
-  /nix/store/j9gd30hx7hr5fm386ya41x0nkyxhwbwh-activate.drv
-  /nix/store/lzhhaxj4iwyyf4kzp1h29jg6b9ykpdwq-nixos-system-nixos-26.05.20261209.1a67909.drv
-this path will be fetched (16.3 MiB download, 18.0 MiB unpacked):
-  /nix/store/j2ar2x3kbi7rkajlnpyvda9aklq5rd82-pakku-1.5.0
-copying path '/nix/store/j2ar2x3kbi7rkajlnpyvda9aklq5rd82-pakku-1.5.0' from 'https://cache.nixos.org'...
-building '/nix/store/2r9wjna141sfwfpwc8lhh54wlq8jl249-hm_.localshareapplicationsesde.desktop.drv'...
+  /nix/store/lzhs3d0pw12dggf99xpjxc9dvwkw01nz-es-de-3.5.0-fhsenv-profile.drv
+  /nix/store/c5jnvd2il8rqyb69a6hzzjrcw94xszvg-es-de-3.5.0-fhsenv-rootfs.drv
+  /nix/store/nkkbs07sj66z49qbprrr18x79irgraff-ES-DE_x64.AppImage.drv
+  /nix/store/pvkknxx78s8f0lclmghh1sf7bf8pqwjx-es-de-3.5.0-extracted.drv
+  /nix/store/crkhy3dgjxr0kkbagn0jzgcz2dg017xn-es-de-3.5.0-init.drv
+  /nix/store/lnvw4714jdp3h6pjp0rm2wlm142ag122-es-de-3.5.0-bwrap.drv
+  /nix/store/qzyscbxldbdqnki3m9xjcwb75yw3276f-es-de-3.5.0.drv
+  /nix/store/917xgvssinh5xbmm2dkmaj9ih77cilg8-home-manager-path.drv
+  /nix/store/9f9xhrnpddrqg851lms7r8c721iidbzg-user-environment.drv
+  /nix/store/iwgj2kxvgckv5lnw10732nsd653xsp2y-hm_fontconfigconf.d10hmfonts.conf.drv
+  /nix/store/rzsmcykzj2jifwbza41j8pfdnm92ajdf-home-manager-files.drv
+  /nix/store/czbbzbyjigxl1mfl4phpr2kim5k6kw2a-home-manager-generation.drv
+  /nix/store/a86prajqjcy7g6ycn6i1mj87b3x41m16-unit-home-manager-enzo.service.drv
+  /nix/store/yb60qbba16yv3nbcm4mlrn8f3ckzhxr2-system-units.drv
+  /nix/store/rajj2n3r2hpdgijlhkd46a7lbmfp8r7y-etc.drv
+  /nix/store/qhdvsd6prqp4369ajyafn58jbbk955m4-activate.drv
+  /nix/store/8g4261n7mirwd2x9vn3pq20g33l040lc-nixos-system-nixos-26.05.20261209.1a67909.drv
+building '/nix/store/lzhs3d0pw12dggf99xpjxc9dvwkw01nz-es-de-3.5.0-fhsenv-profile.drv'...
 building '/nix/store/nkkbs07sj66z49qbprrr18x79irgraff-ES-DE_x64.AppImage.drv'...
 error: hash mismatch in fixed-output derivation '/nix/store/nkkbs07sj66z49qbprrr18x79irgraff-ES-DE_x64.AppImage.drv':
          specified: sha256-PGGkTXONVRY9qljt5wcgtCWg32JGDATcI908pYZyNYE=
             got:    sha256-q8KZmhI4X4V3W9P5hvqJHHa2nfN5H3wS5MeDzzw2MPU=
-building '/nix/store/5w2jisknsad6qvl8bgdaxjp232v080bl-emulationstation-de-3.5.0-fhsenv-profile.drv'...
-error: Cannot build '/nix/store/7f48907xai34mf5dgsqjf2j7yhdls8ss-emulationstation-de-3.5.0-extracted.drv'.
+building '/nix/store/c5jnvd2il8rqyb69a6hzzjrcw94xszvg-es-de-3.5.0-fhsenv-rootfs.drv'...
+error: Cannot build '/nix/store/pvkknxx78s8f0lclmghh1sf7bf8pqwjx-es-de-3.5.0-extracted.drv'.
        Reason: 1 dependency failed.
        Output paths:
-         /nix/store/7fr0ar3ngvxc494flx595rfkxdcaj4ls-emulationstation-de-3.5.0-extracted
-error: Cannot build '/nix/store/ng4v90wz3akrcyyqfnlpy4gcaim6cd18-emulationstation-de-3.5.0-init.drv'.
+         /nix/store/jf04pvw9kl8l1jp8zs01sn0pa8l14cdq-es-de-3.5.0-extracted
+error: Cannot build '/nix/store/crkhy3dgjxr0kkbagn0jzgcz2dg017xn-es-de-3.5.0-init.drv'.
        Reason: 1 dependency failed.
        Output paths:
-         /nix/store/6xfshfc2g3sb1sn76gnyg0yd3fwdyzl6-emulationstation-de-3.5.0-init
-error: Cannot build '/nix/store/3nm3slsnd4bl45zq14gx9arcvwzlf4g0-emulationstation-de-3.5.0-bwrap.drv'.
+         /nix/store/c6pjxxv6nwdjlbvdkjm74qws7r3yg2y5-es-de-3.5.0-init
+error: Cannot build '/nix/store/lnvw4714jdp3h6pjp0rm2wlm142ag122-es-de-3.5.0-bwrap.drv'.
        Reason: 1 dependency failed.
        Output paths:
-         /nix/store/syzbi45sz4bzb3y02id70fff8jlfqiys-emulationstation-de-3.5.0-bwrap
+         /nix/store/l29bmhfjf3rsim6p5h21y6za8ncdkjqa-es-de-3.5.0-bwrap
 building '/nix/store/9r7fx94c0nk4fana8ywg0yz9gxm0hk3x-gb-studio-4.3.3-fhsenv-profile.drv'...
-error: Cannot build '/nix/store/kpprb98ngvlsd6bbchlq8mzcjlmbn9gh-emulationstation-de-3.5.0.drv'.
+error: Cannot build '/nix/store/qzyscbxldbdqnki3m9xjcwb75yw3276f-es-de-3.5.0.drv'.
        Reason: 1 dependency failed.
        Output paths:
-         /nix/store/443md8f5s13zxwqqaixk8zldjsj3331c-emulationstation-de-3.5.0
-error: Cannot build '/nix/store/cpr6asyj3n91cn7c40iy6qhvrqy37czq-home-manager-path.drv'.
+         /nix/store/p8ya6bndm6svghrndzw0rpy5xsasjqdq-es-de-3.5.0
+error: Cannot build '/nix/store/917xgvssinh5xbmm2dkmaj9ih77cilg8-home-manager-path.drv'.
        Reason: 1 dependency failed.
        Output paths:
-         /nix/store/0phsz41v1q9fzjs4irc1rwyhqjljwx0n-home-manager-path
-error: Cannot build '/nix/store/wahrq2mypk1mzqskxkfwdg7q0qkl9dxk-home-manager-generation.drv'.
+         /nix/store/y4bzjrcj76l1g8d7pwbibrw89ajiwsxm-home-manager-path
+error: Cannot build '/nix/store/czbbzbyjigxl1mfl4phpr2kim5k6kw2a-home-manager-generation.drv'.
        Reason: 1 dependency failed.
        Output paths:
-         /nix/store/hcggqkfbc141v3fqbis4vga7njwh6lli-home-manager-generation
-error: Cannot build '/nix/store/mvyghjcr2kng9kxhw0gnwvmpf9y7wbkc-user-environment.drv'.
+         /nix/store/41c7l4b00ialrkvlm6rm48qfw0mghjc2-home-manager-generation
+error: Cannot build '/nix/store/9f9xhrnpddrqg851lms7r8c721iidbzg-user-environment.drv'.
        Reason: 1 dependency failed.
        Output paths:
-         /nix/store/qm66mm5mwivzibi1y1p4xgc7wkcfv99d-user-environment
-error: Cannot build '/nix/store/4vzxs1wjm3xyhbdhj9q9wgssvhaax7rv-etc.drv'.
+         /nix/store/y0w4z950l8gc7bmcnpls4ggfm874lk7z-user-environment
+error: Cannot build '/nix/store/rajj2n3r2hpdgijlhkd46a7lbmfp8r7y-etc.drv'.
        Reason: 1 dependency failed.
        Output paths:
-         /nix/store/zvswlfpmg1skyf1vjb7fcgynv3zbh3m4-etc
-error: Cannot build '/nix/store/lzhhaxj4iwyyf4kzp1h29jg6b9ykpdwq-nixos-system-nixos-26.05.20261209.1a67909.drv'.
+         /nix/store/8f9hdvx4p7miksal2vfkx8f42pa19dq3-etc
+error: Cannot build '/nix/store/8g4261n7mirwd2x9vn3pq20g33l040lc-nixos-system-nixos-26.05.20261209.1a67909.drv'.
        Reason: 1 dependency failed.
        Output paths:
-         /nix/store/mag02x64jmri8mm0wfz20b41ni9hvfs9-nixos-system-nixos-26.05.20261209.1a67909
+         /nix/store/ba0aqsbh79hzw03rx35n24a5g3fj4a9f-nixos-system-nixos-26.05.20261209.1a67909
 Command 'nix --extra-experimental-features 'nix-command flakes' build --print-out-paths '/etc/nixos#nixosConfigurations."nixos".config.system.build.toplevel' --no-link' returned non-zero exit status 1.
