@@ -51,6 +51,11 @@
     loader.timeout = 5;
   };
 
+  zramSwap = {
+    enable = true;
+    memoryPercent = 25; # ~3.5 GiB comprimidos; subir a 50 si hace falta
+  };
+
   # Allows for executing binaries compiled for generic Linux distributions
   programs.nix-ld = {
     enable = true;
@@ -264,6 +269,8 @@
     # Let GC drop .drv files and dev outputs that nothing references.
     keep-derivations = false;
     keep-outputs = false;
+    max-jobs = 1;
+    cores = 8;
   };
 
   # Start automatic GC when free space drops below 5 GiB,

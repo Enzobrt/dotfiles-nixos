@@ -6,10 +6,10 @@
   # ES-DE wrapper
   es-de = pkgs.appimageTools.wrapType2 {
     pname = "emulationstation-de";
-    version = "3.4.1";
+    version = "3.5.0";
 
     src = pkgs.fetchurl {
-      url = "https://gitlab.com/es-de/emulationstation-de/-/package_files/288156961/download";
+      url = "https://packages.es-de.org/release/3.5.0/ES-DE_x64.AppImage";
       sha256 = "109mfa3aag6x4gf08326cbgs09dl403ygvaqm8yicmcdfd6s8q9w";
     };
   };
@@ -17,11 +17,11 @@
   # Curseforge wrapper
   curseforge = pkgs.appimageTools.wrapType2 {
     pname = "curseforge";
-    version = "1.314";
+    version = "1.330.1";
 
     src = pkgs.fetchurl {
-      url = "https://curseforge.overwolf.com/downloads/curseforge-latest-linux.AppImage";
-      hash = "sha256-oyyafO42ysqodDbSog58kV3zg3F2ajVB1/ppeveaQK4=";
+      url = "https://curseforge.overwolf.com/electron/linux/CurseForge-1.330.1-44697.AppImage";
+      hash = "sha256-fJfLdnQcVyYA0YpyNTnK0NDJV2aMVlPQkqKn6mBb/k4=";
     };
   };
 
@@ -56,15 +56,16 @@
     };
   };
 
-  # Cartridges
-  cartridges-fixed = pkgs.cartridges.overrideAttrs (oldAttrs: {
-    postPatch =
-      (oldAttrs.postPatch or "")
-      + ''
-        substituteInPlace cartridges/window.py \
-          --replace-fail 'label=games_no,' 'label=str(games_no),'
-      '';
-  });
+  # GB Studio
+  gb-studio = pkgs.appimageTools.wrapType2 {
+    pname = "gb-studio";
+    version = "4.3.3";
+
+    src = pkgs.fetchurl {
+      url = "https://github.com/chrismaltby/gb-studio/releases/download/v4.3.3/gb-studio-linux.AppImage";
+      hash = "sha256-o3lYEUO9XmaeUZvCKwsRJhrO/bN8z7wIcDqDjB/ioH8=";
+    };
+  };
 
   # Openbar - gnome 50
   openbar = pkgs.stdenvNoCC.mkDerivation {
@@ -97,13 +98,12 @@ in {
     simple-scan
     gnome-builder
 
-    pika-backup
-    backintime
-    cartridges-fixed
+    # pika-backup
+    # backintime
     gnome-music
     gnome-calculator
     switcheroo
-    #junction
+    # junction
 
     ## Internet
     brave
@@ -117,37 +117,39 @@ in {
     vim
     typst
     typst-live
-    #audacity
     audacity-4
-    easyeffects
+    # easyeffects
     libreoffice
     gimp
-    imagemagick
+    # imagemagick
     aseprite
     obs-studio
     zathura
     blender
-    librecad
     obsidian
     keepassxc
-    #arduino
+    # arduino
+    librecad
 
     ## Game making
     godot
-    #unityhub
+    gb-studio
+    # unityhub
 
     ## Games
     gamemode
     gamescope
-    tinywii
+    # tinywii
 
-    #mindustry-wrapper
+    # mindustry
+    # mindustry-wrapper
 
     steam
     heroic
     modrinth-app
     curseforge
     r2modman
+    pakku
 
     retroarch-full
     es-de
@@ -157,15 +159,14 @@ in {
 
     ## Media
     mpv
-    jellyfin
-    #vlc
-
+    # jellyfin
     # ani-cli # Descargar animes y mangas
 
     kdePackages.kdenlive
 
-    ## Automation
-    # crossmacro
+    ## Nix
+    nh
+    dconf2nix
 
     ## Terminal
     ghostty
@@ -173,7 +174,7 @@ in {
     wofi
     rofi
 
-    fast-ssh
+    # fast-ssh
 
     yazi
     fzf
@@ -186,8 +187,6 @@ in {
     btop
 
     tldr
-
-    dconf2nix
 
     ffmpeg
     ncmpcpp
@@ -207,7 +206,6 @@ in {
 
     # tty-clock
 
-    #typer
     tt
 
     ydotool
@@ -263,7 +261,7 @@ in {
     [desktop entry]
     name=es-de
     comment=emulationstation desktop edition
-    exec=emulationstation-de
+    exec=es-de
     icon=applications-games
     terminal=false
     type=application
