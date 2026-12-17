@@ -1,4 +1,4 @@
-{ ... }: {
+{...}: {
   flake.homeModules.vicinae = {
     config,
     pkgs,
@@ -46,16 +46,16 @@
         launcher_window.opacity = 0.98;
       };
 
-      extensions =
-        with vicinae-extensions.packages.${pkgs.stdenv.hostPlatform.system}; [
-          nix
-          power-profile
-          it-tools
-        ];
+      extensions = with vicinae-extensions.packages.${pkgs.stdenv.hostPlatform.system}; [
+        nix
+        power-profile
+        it-tools
+      ];
     };
 
     home.file."local/share/vicinae/scripts" = {
-      source = config.lib.file.mkOutOfStoreSymlink
+      source =
+        config.lib.file.mkOutOfStoreSymlink
         "/home/enzo/Documents/programacion";
     };
   };

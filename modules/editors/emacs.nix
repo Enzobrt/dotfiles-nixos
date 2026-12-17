@@ -1,5 +1,5 @@
-{ inputs, ... }: {
-  flake.homeModules.emacs = { pkgs, ... }: {
+{inputs, ...}: {
+  flake.homeModules.emacs = {pkgs, ...}: {
     imports = [
       inputs.nix-doom-emacs-unstraightened.homeModule
     ];

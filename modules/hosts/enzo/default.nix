@@ -1,19 +1,22 @@
-{ self, inputs, ... }: {
+{
+  self,
+  inputs,
+  ...
+}: {
+  flake.nixosConfigurations.nixos = inputs.nixpkgs.lib.nixosSystem {
+    system = "x86_64-linux";
 
-  flake.nixosConfigurations.nixos =
-    inputs.nixpkgs.lib.nixosSystem {
-      system = "x86_64-linux";
+    modules = [
+      self.nixosModules.enzo
+    ];
+  };
 
-      modules = [
-        self.nixosModules.enzo
-      ];
-    };
-
-  flake.nixosModules.enzo = { ... }: {
+  flake.nixosModules.enzo = {...}: {
     imports = [
       ../../../hosts/enzo/configuration.nix
       inputs.vicinae.nixosModules.default
       inputs.home-manager.nixosModules.default
+      self.nixosModules.rtl8852bd
     ];
 
     nixpkgs.overlays = [
@@ -25,8 +28,8 @@
       (final: prev: {
         modrinth-app = final.symlinkJoin {
           name = "modrinth-app";
-          paths = [ prev.modrinth-app ];
-          nativeBuildInputs = [ final.makeWrapper ];
+          paths = [prev.modrinth-app];
+          nativeBuildInputs = [final.makeWrapper];
 
           postBuild = ''
             wrapProgram "$out/bin/ModrinthApp" \
@@ -47,11 +50,13 @@
       backupFileExtension = "backup";
 
       extraSpecialArgs = {
-        inherit (inputs)
+        inherit
+          (inputs)
           vicinae
           vicinae-extensions
           openbar-src
-          niri;
+          niri
+          ;
 
         inherit inputs self;
 
@@ -62,7 +67,7 @@
     };
   };
 
-  flake.homeModules.enzo = { ... }: {
+  flake.homeModules.enzo = {...}: {
     imports = [
       ## Inputs
       inputs.vicinae.homeManagerModules.default

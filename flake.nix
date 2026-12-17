@@ -1,4 +1,3 @@
-
 {
   description = "NixOS configuration";
 
@@ -27,8 +26,7 @@
       flake = false;
     };
 
-    opencode.url =
-      "github:anomalyco/opencode/014614d35b397775e5d397a490fc72368c894ec2";
+    opencode.url = "github:anomalyco/opencode/014614d35b397775e5d397a490fc72368c894ec2";
 
     nix-doom-emacs-unstraightened = {
       url = "github:marienz/nix-doom-emacs-unstraightened";
@@ -43,6 +41,6 @@
 
   outputs = inputs:
     inputs.flake-parts.lib.mkFlake
-      { inherit inputs; }
-      (inputs.import-tree ./modules);
+    {inherit inputs;}
+    (inputs.import-tree ./modules);
 }

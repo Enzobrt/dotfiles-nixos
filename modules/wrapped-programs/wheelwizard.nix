@@ -1,5 +1,5 @@
-{ ... }: {
-  perSystem = { pkgs, ... }: {
+{...}: {
+  perSystem = {pkgs, ...}: {
     packages.wheelwizard = pkgs.stdenv.mkDerivation {
       pname = "wheelwizard";
       version = "2.5.7";
@@ -59,7 +59,7 @@
           comment = "Mario Kart Wii Mod Manager & Retro Rewind Auto Updater";
           desktopName = "Wheel Wizard";
           genericName = "Mario Kart Wii Mod Manager";
-          categories = [ "Game" ];
+          categories = ["Game"];
           startupWMClass = "WheelWizard";
         })
       ];
@@ -78,32 +78,32 @@
         mkdir -p $out/bin
         makeWrapper $out/lib/wheelwizard/WheelWizard $out/bin/WheelWizard \
           --prefix LD_LIBRARY_PATH : ${pkgs.lib.makeLibraryPath [
-            pkgs.icu.out
-            pkgs.libglvnd
-            pkgs.wayland
-            pkgs.libxkbcommon
-            pkgs.libdrm
-            pkgs.libdecor
-            pkgs.mesa.out
-            pkgs.libGL
-            pkgs.libx11
-            pkgs.libxcursor
-            pkgs.libxi
-            pkgs.libxrandr
-            pkgs.libxext
-            pkgs.libxfixes
-            pkgs.libxrender
-            pkgs.libxinerama
-            pkgs.libxcb
-            pkgs.libICE
-            pkgs.libSM
-            pkgs.zlib
-            pkgs.openssl.out
-            pkgs.fontconfig.lib
-            pkgs.freetype
-            pkgs.glib
-            pkgs.stdenv.cc.cc.lib
-          ]}
+          pkgs.icu.out
+          pkgs.libglvnd
+          pkgs.wayland
+          pkgs.libxkbcommon
+          pkgs.libdrm
+          pkgs.libdecor
+          pkgs.mesa.out
+          pkgs.libGL
+          pkgs.libx11
+          pkgs.libxcursor
+          pkgs.libxi
+          pkgs.libxrandr
+          pkgs.libxext
+          pkgs.libxfixes
+          pkgs.libxrender
+          pkgs.libxinerama
+          pkgs.libxcb
+          pkgs.libICE
+          pkgs.libSM
+          pkgs.zlib
+          pkgs.openssl.out
+          pkgs.fontconfig.lib
+          pkgs.freetype
+          pkgs.glib
+          pkgs.stdenv.cc.cc.lib
+        ]}
 
         mkdir -p $out/share/icons/hicolor/256x256/apps
         cp $icon $out/share/icons/hicolor/256x256/apps/io.github.TeamWheelWizard.WheelWizard.png

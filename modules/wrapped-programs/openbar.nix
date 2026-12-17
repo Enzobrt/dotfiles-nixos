@@ -1,5 +1,5 @@
-{ inputs, ... }: {
-  perSystem = { pkgs, ... }: {
+{inputs, ...}: {
+  perSystem = {pkgs, ...}: {
     packages.openbar = pkgs.stdenvNoCC.mkDerivation {
       pname = "openbar";
       version = "50";

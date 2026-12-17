@@ -1,12 +1,12 @@
-{ ... }: {
-  flake.homeModules.userServices = { pkgs, ... }: {
+{...}: {
+  flake.homeModules.userServices = {pkgs, ...}: {
     systemd.user.services.minecraft-toggl-tracker = {
       Unit = {
         Description = "Minecraft Toggl Tracker";
-        After = [ "network.target" "eww-daemon.service" ];
+        After = ["network.target" "eww-daemon.service"];
       };
 
-      Install.WantedBy = [ "graphical-session.target" ];
+      Install.WantedBy = ["graphical-session.target"];
 
       Service = {
         ExecStart = "/home/enzo/Documents/programacion/scripts/mc-toggl-track.sh";
@@ -21,7 +21,7 @@
     systemd.user.services.eww-daemon = {
       Unit = {
         Description = "Eww daemon";
-        After = [ "graphical-session.target" ];
+        After = ["graphical-session.target"];
       };
 
       Service = {
@@ -29,13 +29,13 @@
         Restart = "on-failure";
       };
 
-      Install.WantedBy = [ "graphical-session.target" ];
+      Install.WantedBy = ["graphical-session.target"];
     };
 
     systemd.user.services.ydotoold = {
       Unit = {
         Description = "ydotool daemon";
-        After = [ "graphical-session.target" ];
+        After = ["graphical-session.target"];
       };
 
       Service = {
@@ -43,7 +43,7 @@
         Restart = "on-failure";
       };
 
-      Install.WantedBy = [ "default.target" ];
+      Install.WantedBy = ["default.target"];
     };
   };
 }

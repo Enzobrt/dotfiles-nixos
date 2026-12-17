@@ -1,5 +1,10 @@
-{ ... }: {
-  flake.homeModules.theme = { config, pkgs, colors, ... }: {
+{...}: {
+  flake.homeModules.theme = {
+    config,
+    pkgs,
+    colors,
+    ...
+  }: {
     home.packages = with pkgs; [
       ## Fonts
       nerd-fonts.jetbrains-mono
@@ -71,8 +76,8 @@
       enable = true;
 
       defaultFonts = {
-        monospace = [ "JetBrainsMono NF" ];
-        sansSerif = [ "JetBrainsMono NF" ];
+        monospace = ["JetBrainsMono NF"];
+        sansSerif = ["JetBrainsMono NF"];
       };
     };
 

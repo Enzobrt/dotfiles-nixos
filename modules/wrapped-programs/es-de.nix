@@ -1,5 +1,5 @@
-{ ... }: {
-  perSystem = { pkgs, ... }: {
+{...}: {
+  perSystem = {pkgs, ...}: {
     packages.es-de = pkgs.appimageTools.wrapType2 {
       pname = "es-de";
       version = "3.5.0";

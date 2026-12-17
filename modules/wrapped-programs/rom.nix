@@ -1,5 +1,5 @@
-{ ... }: {
-  perSystem = { pkgs, ... }: {
+{...}: {
+  perSystem = {pkgs, ...}: {
     packages.rom = pkgs.rustPlatform.buildRustPackage {
       pname = "rom";
       version = "0.6.2";

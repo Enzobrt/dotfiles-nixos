@@ -1,4 +1,4 @@
-{ ... }: {
+{...}: {
   flake.homeModules.wofi = {
     programs.wofi = {
       enable = true;

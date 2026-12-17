@@ -2,7 +2,7 @@
   self,
   pkgs,
   ...
-}:{
+}: {
   home.packages = with pkgs; [
     ## System
     #vicinae # Desactivado xq se configurar en viciane.nix
@@ -40,6 +40,7 @@
     vim
     typst
     typst-live
+    texliveTeTeX
     self.packages.${pkgs.stdenv.hostPlatform.system}.audacity-4
     # easyeffects
     libreoffice

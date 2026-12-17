@@ -1,8 +1,8 @@
-{ ... }: {
+{...}: {
   flake.homeModules.starship = {
     programs.starship = {
       enable = true;
-      presets = [ "nerd-font-symbols" ];
+      presets = ["nerd-font-symbols"];
 
       settings = {
         character = {

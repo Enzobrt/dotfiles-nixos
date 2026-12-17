@@ -1,5 +1,5 @@
-{ ... }: {
-  perSystem = { pkgs, ... }: {
+{...}: {
+  perSystem = {pkgs, ...}: {
     packages.audacity-4 = pkgs.appimageTools.wrapType2 {
       pname = "audacity-4";
       version = "4.0.0";
@@ -26,4 +26,3 @@
     };
   };
 }
-

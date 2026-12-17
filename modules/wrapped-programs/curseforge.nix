@@ -1,5 +1,5 @@
-{ ... }: {
-  perSystem = { pkgs, ... }: {
+{...}: {
+  perSystem = {pkgs, ...}: {
     packages.curseforge = pkgs.appimageTools.wrapType2 {
       pname = "curseforge";
       version = "1.330.1";
@@ -26,4 +26,3 @@
     };
   };
 }
-

@@ -1,6 +1,9 @@
-
-{ ... }: {
-  flake.homeModules.neovim = { pkgs, colors, ... }: {
+{...}: {
+  flake.homeModules.neovim = {
+    pkgs,
+    colors,
+    ...
+  }: {
     programs.neovim = {
       enable = true;
       defaultEditor = true;

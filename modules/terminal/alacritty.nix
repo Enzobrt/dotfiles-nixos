@@ -1,5 +1,5 @@
-{ ... }: {
-  flake.homeModules.alacritty = { ... }: {
+{...}: {
+  flake.homeModules.alacritty = {...}: {
     programs.alacritty = {
       enable = true;
       theme = "tokyo_night_storm";

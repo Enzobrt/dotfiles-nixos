@@ -1,4 +1,4 @@
-{ ... }: {
+{...}: {
   flake.homeModules.kdeconnect = {
     services.kdeconnect = {
       enable = true;

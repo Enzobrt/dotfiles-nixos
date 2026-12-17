@@ -1,5 +1,5 @@
-{ ... }: {
-  flake.homeModules.homeBase = { ... }: {
+{...}: {
+  flake.homeModules.homeBase = {...}: {
     home.username = "enzo";
     home.homeDirectory = "/home/enzo";
     home.stateVersion = "26.05";

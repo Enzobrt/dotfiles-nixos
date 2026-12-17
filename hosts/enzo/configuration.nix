@@ -11,7 +11,6 @@
   imports = [
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
-    ../../rtl8852bd
   ];
 
   nix.settings.experimental-features = ["nix-command" "flakes"];

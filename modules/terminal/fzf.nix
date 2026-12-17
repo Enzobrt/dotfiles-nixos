@@ -1,5 +1,5 @@
-{ ... }: {
-  flake.homeModules.fzf = { colors, ... }: {
+{...}: {
+  flake.homeModules.fzf = {colors, ...}: {
     programs.fzf = {
       enable = true;
       enableBashIntegration = true;

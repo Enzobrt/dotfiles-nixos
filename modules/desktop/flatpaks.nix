@@ -1,4 +1,4 @@
-{ ... }: {
+{...}: {
   flake.homeModules.flatpaks = {
     services.flatpak.packages = [
       {

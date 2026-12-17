@@ -1,5 +1,5 @@
-{ ... }: {
-  flake.homeModules.xdg = { config, ... }: {
+{...}: {
+  flake.homeModules.xdg = {config, ...}: {
     xdg = {
       enable = true;
 

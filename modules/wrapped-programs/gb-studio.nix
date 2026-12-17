@@ -1,5 +1,5 @@
-{ ... }: {
-  perSystem = { pkgs, ... }: {
+{...}: {
+  perSystem = {pkgs, ...}: {
     packages.gb-studio = pkgs.appimageTools.wrapType2 {
       pname = "gb-studio";
       version = "4.3.3";
@@ -26,4 +26,3 @@
     };
   };
 }
-
