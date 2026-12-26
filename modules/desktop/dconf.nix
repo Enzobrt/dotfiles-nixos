@@ -1,7 +1,6 @@
-# Generated via dconf2nix: https://github.com/gvolpe/dconf2nix
-{...}: {
+{inputs, ...}: {
   flake.homeModules.dconf = {lib, ...}:
-    with lib.hm.gvariant; {
+    with inputs.home-manager.lib.hm.gvariant; {
       dconf.settings = {
         "apps/seahorse/listing" = {
           keyrings-selected = ["gnupg://"];

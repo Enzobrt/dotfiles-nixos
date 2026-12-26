@@ -7,7 +7,7 @@
         nx-c = "cd /etc/nixos/";
         nx-u = "/home/enzo/Documents/programacion/scripts/nixos-update.sh";
         sc = "cd /home/enzo/Documents/programacion/scripts/";
-        prog = "cd ~/Documents/programacion/ && cd $(find */ -maxdepth 3 -type d | fzf --cycle)";
+        prog = "cd ~/Documents/programacion/ && cd $(find */ -maxdepth 4 -type d | fzf --cycle)";
         cole = "cd ~/Documents/Cole/ && cd $(find */ -maxdepth 4 -type d | fzf --cycle)";
         task = "nvim ~/Documents/notas-obsidian/tasks.md";
         notas = "cd ~/Documents/notas-obsidian/ && nvim $(find **md -type f -maxdepth 4 | fzf --cycle)";

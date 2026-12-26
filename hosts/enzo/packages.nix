@@ -133,6 +133,9 @@
 
     tt
 
+    # celeste
+    rclone
+
     ydotool
     xclip
 
@@ -142,6 +145,8 @@
     curl
     unzip
     zip
+    p7zip
+    unrar
     gh
     pandoc
     stow
@@ -160,7 +165,6 @@
     ripgrep
     zenity
     libnotify
-    unrar
 
     ## Programming
     go
@@ -174,6 +178,7 @@
         random2
         pyinstaller
         nuitka
+        pytest
       ]))
   ];
 
