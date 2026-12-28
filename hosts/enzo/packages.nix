@@ -84,7 +84,7 @@
     ## Media
     mpv
     # jellyfin
-    # ani-cli # Descargar animes y mangas
+    ani-cli
 
     kdePackages.kdenlive
 
@@ -165,6 +165,7 @@
     ripgrep
     zenity
     libnotify
+    vulkan-tools
 
     ## Programming
     go
